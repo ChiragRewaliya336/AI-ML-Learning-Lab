@@ -1,0 +1,5 @@
+Python is a high-level, interpreted programming language known for its clean, readable syntax that closely resembles plain English. 
+Created by Guido van Rossum and first released in 1991, it emphasizes code readability and simplicity, allowing developers to write clear, logical programs with fewer lines of code compared to languages like C++ or Java. 
+Because of its versatility and massive ecosystem of libraries, Python has become the standard language across several major fields, including artificial intelligence, machine learning, data science, web development, and task automation.
+ Whether a programmer is building a backend server with frameworks like Flask and Django, analyzing large datasets with Pandas, or training neural networks using python and TensorFlow, Python provides accessible tools for both beginners and experienced software engineers. 
+ Its cross-platform compatibility, active global community, and support for multiple programming paradigms—including procedural, object-oriented, and functional programming—make it one of the most widely adopted languages in modern software engineering.
